@@ -26556,3 +26556,5 @@ data,reservatorio,cota_m,volume_hm3,capacidade_hm3,pct_sar,endpoint
 2026-12-08,descoberto,1028.43,67.84,85.99,78.89,retornaMedicoes
 2026-12-09,descoberto,1028.46,68.17,85.99,79.28,retornaMedicoes
 2026-12-09,santa_maria,1070.24,48.44,61.31,79.01,retornaMedicoes
+2026-12-10,descoberto,1028.46,68.17,85.99,79.28,retornaMedicoes
+2026-12-10,santa_maria,1070.23,48.37,61.31,78.89,retornaMedicoes
